@@ -946,17 +946,10 @@ export default function WeddingInvitation() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.9 }}
-                  className="grid items-stretch gap-5 sm:gap-8 md:grid-cols-[0.85fr_1.15fr]"
+                  className="mx-auto flex max-w-2xl flex-col gap-5 sm:gap-6"
                 >
                   <div className="flex flex-col justify-center">
-                    <div className="flex flex-col items-center gap-3 px-8 py-9 text-center bg-[#fcf8ee] border border-[#b98a2f]/35 rounded-[26px_26px_18px_18px] shadow-[0_16px_36px_-26px_rgba(120,86,30,0.45)]">
-                      <img
-                        src={WEDDING.venue.image}
-                        alt={WEDDING.venue.name[lang]}
-                        loading="lazy"
-                        draggable={false}
-                        className="mb-2 w-full max-w-[440px] select-none rounded-2xl opacity-95"
-                      />
+                    <div className="flex flex-col items-center gap-3 px-8 py-7 text-center bg-[#fcf8ee] border border-[#b98a2f]/35 rounded-[26px_26px_18px_18px] shadow-[0_16px_36px_-26px_rgba(120,86,30,0.45)]">
                       <div className="flex flex-col gap-1">
                         <span className="label-latin text-[0.62rem] uppercase tracking-[0.3em] text-[#b98a2f]">
                           Venue
@@ -972,7 +965,7 @@ export default function WeddingInvitation() {
                   </div>
 
                   <div className="flex flex-col gap-4">
-                    <div className="relative min-h-[300px] flex-1 overflow-hidden rounded-[18px] border border-[#b98a2f]/40 shadow-[0_28px_56px_-34px_rgba(120,86,30,0.5)]">
+                    <div className="relative min-h-[340px] flex-1 overflow-hidden rounded-[18px] border border-[#b98a2f]/40 shadow-[0_28px_56px_-34px_rgba(120,86,30,0.5)]">
                       <iframe
                         title={`Map of ${WEDDING.venue.name.en}`}
                         src={`https://maps.google.com/maps?q=${encodeURIComponent(WEDDING.venue.mapQuery)}&z=15&hl=en&output=embed`}

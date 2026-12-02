@@ -31,7 +31,6 @@ export const WEDDING = {
   venue: {
     name: { en: "Vinrich Lake Resort", si: "වින්රිච් ලේක් රිසෝට්" },
     city: { en: "Piliyandala", si: "පිළියන්දල" },
-    image: "/Gemini_Generated_Image_vhxsegvhxsegvhxs.jpg",
     mapQuery: "Vinrich Lake Resort, Piliyandala, Sri Lanka",
     googleMapsLink: "https://maps.app.goo.gl/uaD9N1ybWQ3Lbtq86?g_st=ic",
   },
