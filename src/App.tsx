@@ -82,10 +82,10 @@ const TEXT = {
 
 const MAX_RSVP_GUESTS = 10;
 
-const backgroundMusic = "/ssstik.io_1787238853044.mp3";
-// Set VITE_GOOGLE_SCRIPT_URL in .env (and in Vercel > Settings > Environment Variables)
-// to the Web App URL of google-apps-script/Code.gs.
-const googleScriptUrl = (import.meta.env.VITE_GOOGLE_SCRIPT_URL as string | undefined) ?? "";
+const backgroundMusic = "/jaya.mp3";
+// Web App URL of google-apps-script/Code.gs (saves RSVPs and wishes to Google Sheets).
+const googleScriptUrl =
+  "https://script.google.com/macros/s/AKfycbzhQbEO2WhtOY3skopi4c971nforsbTcihnrVu-63FZvwFyCnEY7dEKynKHmKf-Y0ch/exec";
 
 
 function FloatingPetals() {
