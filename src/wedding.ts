@@ -11,8 +11,8 @@ export const WEDDING = {
   family: {
     brideFather: { en: "Mr. K.G. Jinasena", si: "කේ.ජී. ජිනසේන මහතා" },
     brideMother: { en: "Mrs. Nimali Priyangika Kuruvita", si: "නිමාලි ප්‍රියංගිකා කුරුවිට මහත්මිය" },
-    groomFather: { en: "Mr. A.G. Aberathna", si: "ඒ.ජී. ආබේරත්න මහතා" },
-    groomMother: { en: "Mrs. B.G.V.J. Lalani", si: "බී.ජී.වී.ජේ. ලලනි මහත්මිය" },
+    groomFather: { en: "Mr. A.G. Aberathna", si: "ඒ.ජී. අබේරත්න මහතා" },
+    groomMother: { en: "Mrs. B.G.W.J. Lalani", si: "බී.ජී.ඩබ්.ජේ. ලාලනී මහත්මිය" },
   },
   date: {
     numeric: "21 . 01 . 2027",
@@ -26,10 +26,11 @@ export const WEDDING = {
   },
   time: {
     poruwa: { en: "Poruwa ceremony at 9:01 a.m.", si: "පෝරුව චාරිත්‍රය පෙ.ව. 9:01 ට" },
-    reception: { en: "Celebration from 10:00 a.m. to 3:00 p.m.", si: "උත්සවය පෙ.ව. 10:00 සිට ප.ව. 3:00 දක්වා" },
+    reception: { en: "Celebration from 9:00 a.m. to 4:00 p.m.", si: "උත්සවය පෙ.ව. 9:00 සිට ප.ව. 4:00 දක්වා" },
   },
   venue: {
     name: { en: "Vinrich Lake Resort", si: "වින්රිච් ලේක් රිසෝට්" },
+    hall: { en: "Lakewood Chateau", si: "ලේක්වුඩ් ෂැටෝ ශාලාව" },
     city: { en: "Piliyandala", si: "පිළියන්දල" },
     mapQuery: "Vinrich Lake Resort, Piliyandala, Sri Lanka",
     googleMapsLink: "https://maps.app.goo.gl/uaD9N1ybWQ3Lbtq86?g_st=ic",

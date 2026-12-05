@@ -498,7 +498,7 @@ export default function WeddingInvitation() {
               <X className="h-5 w-5" />
             </motion.button>
 
-            <section className="w-full relative flex items-center justify-center overflow-hidden min-h-[100dvh] px-6 pt-28 md:pt-24 pb-[42vw] md:pb-[230px] bg-[radial-gradient(ellipse_at_top,#fffaf0_0%,#f6ead2_55%,#ead7b0_100%)]">
+            <section className="w-full relative flex items-center justify-center overflow-hidden min-h-[100dvh] px-6 pt-28 md:pt-24 pb-28 md:pb-24 bg-[radial-gradient(ellipse_at_top,#fffaf0_0%,#f6ead2_55%,#ead7b0_100%)]">
               {/* Soft glow behind the names */}
               <div
                 className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[620px] h-[620px] max-w-[140vw] rounded-full bg-[#fffdf7] blur-3xl opacity-80"
@@ -519,17 +519,6 @@ export default function WeddingInvitation() {
               <div className="pointer-events-none absolute inset-3 md:inset-6 border border-[#b98a2f]/35" aria-hidden="true" />
               <div className="pointer-events-none absolute inset-[18px] md:inset-[30px] border border-[#b98a2f]/15" aria-hidden="true" />
 
-              {/* Elephant procession along the bottom */}
-              <motion.img
-                src="/hero-procession.webp"
-                alt=""
-                aria-hidden="true"
-                draggable={false}
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.6, duration: 1.2 }}
-                className="pointer-events-none select-none absolute bottom-0 left-1/2 -translate-x-1/2 z-0 w-[115vw] md:w-[760px] drop-shadow-[0_-6px_16px_rgba(120,86,30,0.25)]"
-              />
 
               {/* Twinkling sparkles */}
               {[
@@ -820,7 +809,7 @@ export default function WeddingInvitation() {
                             icon: MapPin,
                             latin: "Venue",
                             label: t.venueLabel,
-                            value: `${WEDDING.venue.name[lang]}, ${WEDDING.venue.city[lang]}`,
+                            value: `${WEDDING.venue.hall[lang]}, ${WEDDING.venue.name[lang]}, ${WEDDING.venue.city[lang]}`,
                           },
                         ].map((item, i) => (
                           <React.Fragment key={item.latin}>
@@ -957,6 +946,9 @@ export default function WeddingInvitation() {
                         <h3 className="font-bold text-[#8c6420] text-[1.2rem] leading-[1.35]">
                           {WEDDING.venue.name[lang]}
                         </h3>
+                        <p className="font-semibold text-[#8c6420] text-[1.02rem]">
+                          {WEDDING.venue.hall[lang]}
+                        </p>
                         <p className="text-[0.95rem] text-[#8a7a60]">
                           {WEDDING.venue.city[lang]}
                         </p>
